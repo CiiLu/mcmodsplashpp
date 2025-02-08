@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "mcmodsplashpp",
+  "version": "${version}",
+  "name": "MCMod Splashes Plus Plus",
+  "description": "",
+  "authors": [
+    ""
+  ],
+  "contact": {
+    "homepage": ""
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+    ],
+    "client": [
+    ]
+  },
+  "mixins": [
+    "mcmodsplashpp.mixins.json"
+  ],
+  "depends": {
+  }
+}

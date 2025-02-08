@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "io.github.ciilu.mcmodsplashpp.mixin",
+  "minVersion": "0.8",
+  "client": [
+    "SplashManagerMixin"
+  ],
+  "mixins": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

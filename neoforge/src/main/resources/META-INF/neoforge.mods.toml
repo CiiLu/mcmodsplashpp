@@ -1,0 +1,16 @@
+modLoader = "javafml"
+loaderVersion = "[2,)"
+license = "MIT"
+
+[[mods]]
+modId = "mcmodsplashpp"
+version = "${version}"
+displayName = "MCMod Splashes Plus Plus"
+authors = ""
+description = '''
+
+'''
+#logoFile = ""
+
+[[mixins]]
+config = "mcmodsplashpp.mixins.json"
