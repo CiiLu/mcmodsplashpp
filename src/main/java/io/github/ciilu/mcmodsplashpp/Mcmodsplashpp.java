@@ -7,5 +7,5 @@ import org.slf4j.Logger;
 @Mod(Mcmodsplashpp.MODID)
 public class Mcmodsplashpp {
     public static final String MODID = "mcmodsplashpp";
-    private static final Logger LOGGER = LogUtils.getLogger();
+    public static final Logger LOGGER = LogUtils.getLogger();
 }
