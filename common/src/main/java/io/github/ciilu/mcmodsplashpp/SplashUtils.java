@@ -1,14 +1,9 @@
 package io.github.ciilu.mcmodsplashpp;
 
-
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
-
 import java.io.BufferedReader;
-import java.io.IOException;
 import java.io.InputStreamReader;
 import java.net.HttpURLConnection;
-import java.net.ProtocolException;
+import java.net.URI;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
 import java.util.regex.Matcher;
@@ -20,7 +15,7 @@ public class SplashUtils {
 
     public String getOnlineSplash() {
         try {
-            URL url = new URL("https://mcmod.cn/");
+            URL url = new URI("https://mcmod.cn/").toURL();
             HttpURLConnection connection = (HttpURLConnection) url.openConnection();
             connection.setReadTimeout(1000);
             connection.setRequestMethod("GET");
