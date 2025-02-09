@@ -14,8 +14,9 @@ import java.nio.charset.StandardCharsets;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
+//参考了 https://github.com/187J3X1-114514/MCmod-flashing-slogan/blob/1.20.1/common/src/main/java/io/homo/mcmodsplash/mcmodsplash/utils/SplashManager.java
 public class SplashUtils {
-    private final Logger LOGGER = LoggerFactory.getLogger(SplashUtils.class);
+
 
     public String getOnlineSplash() {
         try {
@@ -36,18 +37,18 @@ public class SplashUtils {
                 Pattern pattern = Pattern.compile("<div class=\"shadow\">(.+?)</div>");
                 Matcher matcher = pattern.matcher(htmlContent);
                 if (matcher.find()) {
-                    this.LOGGER.info("成功从 MC百科 主页获取标语：{}", matcher.group(1));
+                    Mcmodsplashpp.LOGGER.info("成功从 MC百科 主页获取标语：{}", matcher.group(1));
                     return matcher.group(1);
                 } else {
-                    this.LOGGER.warn("无法从 MC百科 主页提取标语，请联系作者");
+                    Mcmodsplashpp.LOGGER.warn("无法从 MC百科 主页获取标语，请联系作者");
                     return null;
                 }
             } else {
-                this.LOGGER.warn("无法从 MC百科 主页提取标语，状态码 {}", responseCode);
+                Mcmodsplashpp.LOGGER.warn("无法从 MC百科 主页获取标语，状态码 {}", responseCode);
                 return null;
             }
         } catch (Exception e) {
-            this.LOGGER.warn("无法从 MC百科 主页获取标语，错误：{}", e.toString());
+            Mcmodsplashpp.LOGGER.warn("无法从 MC百科 主页获取标语，错误：", e);
         }
         return null;
     }

@@ -1,5 +1,6 @@
 package io.github.ciilu.mcmodsplashpp.mixin;
 
+import io.github.ciilu.mcmodsplashpp.Mcmodsplashpp;
 import io.github.ciilu.mcmodsplashpp.SplashUtils;
 import net.minecraft.client.gui.components.SplashRenderer;
 import net.minecraft.client.resources.SplashManager;
@@ -13,7 +14,11 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 public class SplashManagerMixin {
     @Inject(method = "getSplash",cancellable = true, at=@At("RETURN"))
     public void injectSplash(CallbackInfoReturnable<SplashRenderer> cir) {
-        SplashUtils splashUtils = new SplashUtils();
-        cir.setReturnValue(new SplashRenderer(splashUtils.getOnlineSplash()));
+        String splash = new SplashUtils().getOnlineSplash();
+       if(splash != null) {
+           cir.setReturnValue(new SplashRenderer(splash));
+       }else {
+           Mcmodsplashpp.LOGGER.warn("在从 MC百科 获取标语时发生错误，回退到原版标语...");
+       }
     }
 }
