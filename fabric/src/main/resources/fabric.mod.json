@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "mcmodsplashpp",
+  "version": "${version}",
+  "name": "Mcmod Splash PlusPlus",
+  "description": "",
+  "authors": [
+    "Cilu"
+  ],
+  "contact": {
+    "homepage": ""
+  },
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    "mcmodsplashpp.mixins.json"
+  ],
+  "depends": {
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}
