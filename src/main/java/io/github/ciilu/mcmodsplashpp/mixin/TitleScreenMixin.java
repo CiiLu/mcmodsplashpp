@@ -2,10 +2,8 @@ package io.github.ciilu.mcmodsplashpp.mixin;
 
 import io.github.ciilu.mcmodsplashpp.Mcmodsplashpp;
 import io.github.ciilu.mcmodsplashpp.SplashUtils;
-import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.screen.TitleScreen;
-import net.minecraft.client.resource.language.LanguageDefinition;
-import net.minecraft.client.resource.language.LanguageManager;
+import net.minecraft.util.Language;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
@@ -19,9 +17,9 @@ public class TitleScreenMixin {
 
     @Inject(method = "init", at = @At("RETURN"))
     public void inject(CallbackInfo ci) {
-        LanguageManager languagemanager = MinecraftClient.getInstance().getLanguageManager();
-        LanguageDefinition currentLanguage = languagemanager.getLanguage();
-        if ("zh_cn".equalsIgnoreCase(currentLanguage.getCode())) {
+        String currentLanguage = Language.getInstance().getCode();
+        System.out.println(currentLanguage);
+        if ("zh_cn".equalsIgnoreCase(currentLanguage)) {
             String splash = new SplashUtils().getOnlineSplash();
             if (splash == null) {
                 Mcmodsplashpp.LOGGER.warning("在从MC百科获取标语时发生错误 回退到原版标语...");
