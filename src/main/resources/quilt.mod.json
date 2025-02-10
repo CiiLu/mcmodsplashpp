@@ -1,0 +1,21 @@
+{
+	"schema_version": 1,
+	"quilt_loader": {
+		"group": "io.ciilu",
+		"id": "mcmodspp",
+		"version": "${version}",
+		"metadata": {
+			"name": "Mcmod Splash Plus Plus",
+			"description": ":)",
+			"contributors": {
+				"Ciilu": "Owner"
+			}
+		},
+		"intermediate_mappings": "net.fabricmc:intermediary",
+		"entrypoints": {
+		},
+		"depends": [
+		]
+	},
+	"mixin": "mcmodspp.mixins.json"
+}
