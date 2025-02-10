@@ -32,18 +32,19 @@ public class SplashUtils {
                 Pattern pattern = Pattern.compile("<div class=\"shadow\">(.+?)</div>");
                 Matcher matcher = pattern.matcher(htmlContent);
                 if (matcher.find()) {
-                    Mcmodsplashpp.LOGGER.info("成功从 MC百科 主页获取标语：{}", matcher.group(1));
+                    Mcmodsplashpp.LOGGER.info("成功从 MC百科 主页获取标语");
                     return matcher.group(1);
                 } else {
                     Mcmodsplashpp.LOGGER.warn("无法从 MC百科 主页获取标语，请联系作者");
                     return null;
                 }
             } else {
-                Mcmodsplashpp.LOGGER.warn("无法从 MC百科 主页获取标语，状态码 {}", responseCode);
+                Mcmodsplashpp.LOGGER.warn("无法从 MC百科 主页获取标语");
                 return null;
             }
         } catch (Exception e) {
-            Mcmodsplashpp.LOGGER.warn("无法从 MC百科 主页获取标语，错误：", e);
+            Mcmodsplashpp.LOGGER.warn("无法从MC百科主页获取标语，错误：");
+            e.printStackTrace();
         }
         return null;
     }
