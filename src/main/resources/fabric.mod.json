@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "mcmodsplashpp",
+  "version": "${version}",
+  "name": "mcmodsplashpp",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/mcmodsplashpp/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+    ],
+    "main": [
+    ]
+  },
+  "mixins": [
+    "mcmodsplashpp.mixins.json"
+  ]
+}
