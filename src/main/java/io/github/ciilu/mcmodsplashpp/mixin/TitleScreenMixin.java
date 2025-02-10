@@ -24,12 +24,12 @@ public class TitleScreenMixin {
         if ("zh_cn".equalsIgnoreCase(currentLanguage.getCode())) {
             String splash = new SplashUtils().getOnlineSplash();
             if (splash == null) {
-                Mcmodsplashpp.LOGGER.warn("在从MC百科获取标语时发生错误 回退到原版标语...");
+                Mcmodsplashpp.LOGGER.warning("在从MC百科获取标语时发生错误 回退到原版标语...");
             } else {
                 this.splashText = splash;
             }
         } else {
-            Mcmodsplashpp.LOGGER.warn("当前游戏语言非简体中文 回退到原版标语...");
+            Mcmodsplashpp.LOGGER.warning("当前游戏语言非简体中文 回退到原版标语...");
         }
     }
 }

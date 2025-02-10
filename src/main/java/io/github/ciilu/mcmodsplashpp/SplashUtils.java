@@ -35,15 +35,15 @@ public class SplashUtils {
                     Mcmodsplashpp.LOGGER.info("成功从 MC百科 主页获取标语");
                     return matcher.group(1);
                 } else {
-                    Mcmodsplashpp.LOGGER.warn("无法从 MC百科 主页获取标语，请联系作者");
+                    Mcmodsplashpp.LOGGER.warning("无法从 MC百科 主页获取标语，请联系作者");
                     return null;
                 }
             } else {
-                Mcmodsplashpp.LOGGER.warn("无法从 MC百科 主页获取标语");
+                Mcmodsplashpp.LOGGER.warning("无法从 MC百科 主页获取标语");
                 return null;
             }
         } catch (Exception e) {
-            Mcmodsplashpp.LOGGER.warn("无法从MC百科主页获取标语，错误：");
+            Mcmodsplashpp.LOGGER.warning("无法从MC百科主页获取标语，错误：");
             e.printStackTrace();
         }
         return null;

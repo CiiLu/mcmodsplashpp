@@ -1,8 +1,10 @@
 package io.github.ciilu.mcmodsplashpp;
 
-import org.apache.logging.log4j.LogManager;
-import org.apache.logging.log4j.Logger;
+
+import java.util.logging.Logger;
+
+import static java.util.logging.Logger.getLogger;
 
 public class Mcmodsplashpp {
-    public static final Logger LOGGER = LogManager.getLogger(Mcmodsplashpp.class);
+    public static final Logger LOGGER = getLogger("MCMODSplashpp");
 }
