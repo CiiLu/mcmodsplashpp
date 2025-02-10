@@ -21,7 +21,7 @@ public class TitleScreenMixin {
     public void inject(CallbackInfo ci) {
         LanguageManager languagemanager = MinecraftClient.getInstance().getLanguageManager();
         LanguageDefinition currentLanguage = languagemanager.getLanguage();
-        if ("zh_cn".equals(currentLanguage.getCode())) {
+        if ("zh_cn".equalsIgnoreCase(currentLanguage.getCode())) {
             String splash = new SplashUtils().getOnlineSplash();
             if (splash == null) {
                 Mcmodsplashpp.LOGGER.warn("在从MC百科获取标语时发生错误 回退到原版标语...");
