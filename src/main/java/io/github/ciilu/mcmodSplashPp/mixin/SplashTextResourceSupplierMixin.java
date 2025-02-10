@@ -16,8 +16,8 @@ public class SplashTextResourceSupplierMixin {
     @Inject(method = "get", cancellable = true, at = @At("RETURN"))
     public void injectSplash(CallbackInfoReturnable<String> cir) {
         LanguageManager languagemanager = MinecraftClient.getInstance().getLanguageManager();
-        LanguageDefinition currentLanguage = languagemanager.getLanguage();
-        if ("zh_cn".equals(currentLanguage.getCode())) {
+        String currentLanguageCode = languagemanager.getLanguage();
+        if ("zh_cn".equals(currentLanguageCode)) {
             String splash = new SplashUtils().getOnlineSplash();
             if (splash == null) {
                 Mcmodsplashpp.LOGGER.warn("在从MC百科获取标语时发生错误 回退到原版标语...");
