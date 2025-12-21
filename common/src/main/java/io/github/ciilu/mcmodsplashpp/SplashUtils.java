@@ -13,7 +13,7 @@ import java.util.regex.Pattern;
 public class SplashUtils {
 
 
-    public String getOnlineSplash() {
+    public static String getOnlineSplash() {
         try {
             URL url = new URI("https://mcmod.cn/").toURL();
             HttpURLConnection connection = (HttpURLConnection) url.openConnection();
